@@ -1,6 +1,6 @@
 # Free GPU LLM Lab
 
-[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+[![License: all rights reserved](https://img.shields.io/badge/license-all%20rights%20reserved-lightgrey.svg)](LICENSE)
 [![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-blue.svg)](pyproject.toml)
 [![CI](https://github.com/piyushgargog/free-gpu-llm-lab/actions/workflows/ci.yml/badge.svg)](https://github.com/piyushgargog/free-gpu-llm-lab/actions/workflows/ci.yml)
 
@@ -268,4 +268,4 @@ documents the only expected secret (`HF_TOKEN`), which is never committed.
 
 ## License
 
-[MIT](LICENSE).
+Copyright (c) 2026 Piyush Garg. All rights reserved. See [LICENSE](LICENSE).
