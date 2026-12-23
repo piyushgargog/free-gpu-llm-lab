@@ -8,7 +8,7 @@ version = "0.1.0"
 description = "How far can we push open-weight LLM inference using free GPU compute (Colab/Kaggle)?"
 readme = "README.md"
 requires-python = ">=3.10"
-license = { text = "MIT" }
+license = { file = "LICENSE" }
 authors = [{ name = "Piyush Garg", email = "piyushgargxd@gmail.com" }]
 
 # NOTE: Heavy/GPU dependencies (torch, transformers, bitsandbytes, llama-cpp-python)
